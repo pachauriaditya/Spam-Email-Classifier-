@@ -1,4 +1,4 @@
-# 📧 Spam Email Classifier
+# 📧 Spam Email Classifier-
 
 A machine learning project to detect spam emails using NLP techniques.
 
